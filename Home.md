@@ -13,5 +13,9 @@ the MCU.
 The following diagram tries to illustrate how Compost works and to show what is
 provided and what has to be implemented by the user.
 
-![Functional overview for light mode](docs/_static/image/getting_started/overview-light.svg#gh-light-mode-only)
-![Functional overview for dark mode](docs/_static/image/getting_started/overview-dark.svg#gh-dark-mode-only)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./image/overview-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./image/overview-dark.svg">
+  <img alt="Functional overview" src="./image/overview-dark.svg">
+</picture>
