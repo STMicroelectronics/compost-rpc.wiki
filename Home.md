@@ -13,7 +13,6 @@ the MCU.
 The following diagram tries to illustrate how Compost works and to show what is
 provided and what has to be implemented by the user.
 
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./image/overview-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./image/overview-dark.svg">
