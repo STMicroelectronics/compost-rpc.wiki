@@ -5,7 +5,7 @@ but make it execute on an MCU.
 
 ## Prerequisites
 
-PC with Linux or Windows.
+PC with Linux, macOS or Windows.
 
 ### Hardware
 
@@ -71,7 +71,7 @@ class ExampleProtocol(Protocol):
 ```
 
 > [!TIP]
-> For a larger example check out the [example protocol definition](./example_protocol_def.py).
+> For a larger example check out the [example protocol definition](https://github.com/STMicroelectronics/compost-rpc/blob/main/example_protocol_def.py).
 
 We call the Python file with function prototypes the protocol definition file.
 
