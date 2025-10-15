@@ -63,7 +63,7 @@ from compost_rpc import Protocol, rpc, U16, U8
 
 # All RPC functions must be in one class inherited from compost_rpc.Protocol
 class ExampleProtocol(Protocol):
-    # You must use the decorator to assign unique msg types to each function
+    # You must use the decorator to assign unique RPC_ID to each function
     @rpc(0x00B)
     def adc_read(self, channel: U8) -> U16: 
         """Reads specified ADC channel"""
