@@ -24,3 +24,7 @@ Raw messages are sent over standard input/output. This can be useful for simple
 communication with another executable/process on the same PC.
 This transport is used for testing Compost implementations for different
 languages against each other.
+
+## CAN FD
+
+User specifies CAN ID for transmit and for receive. CAN FD data contain one Compost message.
