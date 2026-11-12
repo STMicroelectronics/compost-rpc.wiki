@@ -43,7 +43,7 @@ def read8(address: U32) -> U8:
 The corresponding signature in C that Compost generates for you:
 
 ```c
-uint8_t read8(uint32_t address);
+uint8_t read8_handler(struct CompostCtx *ctx, uint32_t address);
 ```
 
 ### Request
