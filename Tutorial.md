@@ -180,7 +180,7 @@ file. Just include `compost.h`.
 ```c
 #include "compost.h"
 
-uint16_t adc_read_handler(uint8_t channel)
+uint16_t example_protocol_adc_read_handler(uint8_t channel)
 {
     // In real application we would read the adc value here.
     // For this example we will just return a dummy value.
@@ -234,8 +234,8 @@ and sends it over serial port
 2. Your firmware receives the message and calls `compost_msg_process(...)` with
 pointers to RX buffer containing the received message and TX buffer
 3. Compost parses the message and calls your function with the passed argument
-`adc_read_handler(0);`
-4. Your `adc_read_handler` function returns the value `1`
+`example_protocol_adc_read_handler(0);`
+4. Your `example_protocol_adc_read_handler` function returns the value `1`
 5. Compost prepares the response message in the TX buffer with this return value
 and `compost_msg_process()` returns
 6. Your firmware sends the response message prepared in the TX buffer by
