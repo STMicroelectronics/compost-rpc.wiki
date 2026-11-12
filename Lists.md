@@ -45,7 +45,7 @@ For example, to get the sum of 32-bit integers passed to the device in a `Compos
 can do the following:
 
 ```c
-uint32_t sum_list_handler(struct CompostSliceU32 data)
+uint32_t sum_list_handler(struct CompostCtx *ctx, struct CompostSliceU32 data)
 {
     int sum = 0;
     for (int i = 0; i < data.len; i++)
@@ -67,9 +67,9 @@ Single list
 
 ```c
 
-struct CompostSliceU32 get_fibonacci_handler(uint32_t n, struct CompostAlloc alloc)
+struct CompostSliceU32 get_fibonacci_handler(struct CompostCtx *ctx, uint32_t n)
 {
-    struct CompostSliceU32 tmp = compost_slice_u32_new(&alloc, n);
+    struct CompostSliceU32 tmp = compost_slice_u32_new(&ctx->alloc, n);
     if (n > 0)
         compost_slice_set(tmp, 0, 0);
     if (n > 1)
@@ -92,9 +92,9 @@ struct ArithmeticSeq {
     struct CompostSliceI32 seq;
 };
 
-struct ArithmeticSeq arithmetic_seq_handler(int32_t start, int32_t d, uint32_t n, struct CompostAlloc alloc)
+struct ArithmeticSeq arithmetic_seq_handler(struct CompostCtx *ctx, int32_t start, int32_t d, uint32_t n)
 {
-    struct ArithmeticSeq tmp = ArithmeticSeq_init(&alloc, n);
+    struct ArithmeticSeq tmp = ArithmeticSeq_init(&ctx->alloc, n);
     tmp.start = start;
     tmp.d = d;
     int32_t a = start;
